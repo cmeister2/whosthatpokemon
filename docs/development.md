@@ -30,7 +30,7 @@ the stable toolchain; coverage requires `llvm-tools-preview`.
 
 The `Success` CI job aggregates the required checks and gates releases.
 
-Release tooling requires Node.js 24.15.0+ (or Node 22.22.2+) and is private npm
+Release tooling requires Node.js 26.13.0 or later and is private npm
 tooling for this Rust crate:
 
 ```sh
