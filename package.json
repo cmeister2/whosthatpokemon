@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": "^22.22.2 || >=24.15.0"
+    "node": ">=26.13.0"
   },
   "repository": {
     "type": "git",
