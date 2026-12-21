@@ -755,9 +755,9 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "magicextract"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "82c55d5c3d3e159d92ed665eca125da35bff3b905d0eb2bf8a2c3529a2e71d54"
+checksum = "273d9158872d75239a7d2dafa6bc909638dff519081a0f6b1e486adc7f361cd5"
 dependencies = [
  "image",
  "imageproc",
